@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Doctor profile placeholder">
+  <rect width="480" height="360" rx="24" fill="#ecfdf5"/>
+  <circle cx="240" cy="128" r="58" fill="#a7f3d0"/>
+  <path d="M117 336c8-77 56-119 123-119s115 42 123 119" fill="#a7f3d0"/>
+  <path d="M209 235l31 39 31-39 22 101h-106z" fill="#fff"/>
+  <path d="M239 276v60" stroke="#059669" stroke-width="7" stroke-linecap="round"/>
+  <path d="M240 115v36m-18-18h36" stroke="#059669" stroke-width="8" stroke-linecap="round"/>
+</svg>
